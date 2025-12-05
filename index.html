@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>консоль</title>
+</head>
+<body>
+    <script>
+        function logElements(array) {
+            array.forEach(function(item) {
+                console.log(item);
+            });
+        }
+
+        function toUpperCase(array) {
+            array.forEach(function(str) {
+                console.log(str.toUpperCase());
+            });
+        }
+
+        function countNegatives(array) {
+            let count = 0;
+            array.forEach(function(num) {
+                if (num < 0) {
+                    count++;
+                }
+            });
+            return count;
+        }
+
+        function logEven(array) {
+            array.forEach(function(num) {
+                if (num % 2 === 0) {
+                    console.log(num);
+                }
+            });
+        }
+
+        const arr = [5, -3, 8, -1, 10, 7];
+
+        console.log("1. Все элементы:");
+        logElements(arr);
+
+        console.log("3. В верхнем регистре:");
+        toUpperCase(["hi", "hello", "js"]);
+
+        console.log("4. Кол-во отрицательных:");
+        console.log(countNegatives(arr));
+
+        console.log("5. Чётные числа:");
+        logEven(arr);
+
+    </script>
+
+</body>
+</html>
+
